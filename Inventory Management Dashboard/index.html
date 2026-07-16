@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <sidebar>
+        <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#categories">Categories</a></li>
+            <li><a href="#suppliers">Suppliers</a></li>
+            <li><a href="#purchase-orders">Purchase Orders</a></li>
+            <li><a href="#sales">Sales</a></li>
+            <li><a href="#inventory">Inventory</a></li>
+            <li><a href="#reports">Reports</a></li>
+            <li><a href="#settings">Settings</a></li>
+        </ul>
+    </sidebar>
+    <main class="main-content">
+        <nav class="top-nav">
+            <div class="brand">
+                <div class="brand-logo" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="3" y="4" width="18" height="16" rx="3" fill="currentColor"></rect>
+                        <path d="M7 10H17" stroke="#0f172a" stroke-width="2" stroke-linecap="round"></path>
+                        <path d="M7 14H13" stroke="#0f172a" stroke-width="2" stroke-linecap="round"></path>
+                    </svg>
+                </div>
+                <h1>Inventory Management System</h1>
+            </div>
+        </nav>
+
+        <section class="summary-grid">
+            <article class="summary-card">
+                <p class="label">Total Products</p>
+                <h2>1,248</h2>
+            </article>
+            <article class="summary-card warning">
+                <p class="label">Low Stock Items</p>
+                <h2>24</h2>
+            </article>
+            <article class="summary-card danger">
+                <p class="label">Out of Stock</p>
+                <h2>8</h2>
+            </article>
+            <article class="summary-card success">
+                <p class="label">Inventory Value</p>
+                <h2>$84,320</h2>
+            </article>
+            <article class="summary-card">
+                <p class="label">Pending Orders</p>
+                <h2>15</h2>
+            </article>
+            <article class="summary-card">
+                <p class="label">Suppliers</p>
+                <h2>32</h2>
+            </article>
+        </section>
+
+        <section class="charts-grid">
+            <article class="chart-card">
+                <h3>Stock Level Overview</h3>
+                <div class="bar-chart" aria-label="Stock level bar chart">
+                    <div class="bar low" style="height: 45%"></div>
+                    <div class="bar medium" style="height: 70%"></div>
+                    <div class="bar high" style="height: 90%"></div>
+                    <div class="bar low" style="height: 55%"></div>
+                    <div class="bar medium" style="height: 80%"></div>
+                    <div class="bar high" style="height: 100%"></div>
+                </div>
+            </article>
+
+            <article class="chart-card">
+                <h3>Monthly Inventory Movement</h3>
+                <div class="line-chart" aria-label="Monthly inventory movement chart">
+                    <span class="dot dot-1"></span>
+                    <span class="dot dot-2"></span>
+                    <span class="dot dot-3"></span>
+                    <span class="dot dot-4"></span>
+                    <span class="dot dot-5"></span>
+                    <span class="dot dot-6"></span>
+                </div>
+            </article>
+        </section>
+
+        <section class="table-card">
+            <div class="table-header">
+                <h3>Recent Transactions</h3>
+                <a href="#">View All</a>
+            </div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Type</th>
+                        <th>Quantity</th>
+                        <th>Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Wireless Mouse</td>
+                        <td>Purchase</td>
+                        <td>30</td>
+                        <td>Jul 14</td>
+                        <td>
+                            <div class="action-cell">
+                                <span class="status completed">Completed</span>
+                                <button class="reorder-btn">Reorder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>USB Cable</td>
+                        <td>Sale</td>
+                        <td>12</td>
+                        <td>Jul 13</td>
+                        <td>
+                            <div class="action-cell">
+                                <span class="status pending">Pending</span>
+                                <button class="reorder-btn">Reorder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Keyboard</td>
+                        <td>Restock</td>
+                        <td>18</td>
+                        <td>Jul 12</td>
+                        <td>
+                            <div class="action-cell">
+                                <span class="status completed">Completed</span>
+                                <button class="reorder-btn">Reorder</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Monitor Stand</td>
+                        <td>Return</td>
+                        <td>4</td>
+                        <td>Jul 11</td>
+                        <td>
+                            <div class="action-cell">
+                                <span class="status warning">Review</span>
+                                <button class="reorder-btn">Reorder</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+</body>
+</html>
